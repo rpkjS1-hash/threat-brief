@@ -1,0 +1,294 @@
+{
+ "edition": "2026-12-04",
+ "epss_date": "2026-12-03",
+ "generated_utc": "2026-12-03T21:45:40Z",
+ "kev": {
+  "catalogVersion": "2026.11.30",
+  "count": 1810,
+  "dateReleased": "2026-11-30T19:44:39.2733Z",
+  "due_soon": 1,
+  "items": [
+   {
+    "cveID": "CVE-2026-125160",
+    "dateAdded": "2026-11-30",
+    "dueDate": "2026-12-14",
+    "epss": 0.00857,
+    "pct": 0.59651,
+    "product": "TYPO3 CMS",
+    "ransomware": "Unknown",
+    "shortDescription": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+    "vendorProject": "TYPO3",
+    "vulnerabilityName": "TYPO3 CMS Information Disclosure Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-61500",
+    "dateAdded": "2026-11-30",
+    "dueDate": "2026-12-03",
+    "epss": 0.5532,
+    "pct": 0.9905,
+    "product": "HTTP File Server (HFS)",
+    "ransomware": "Unknown",
+    "shortDescription": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+    "vendorProject": "Rejetto",
+    "vulnerabilityName": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-136716",
+    "dateAdded": "2026-11-27",
+    "dueDate": "2026-11-30",
+    "epss": 0.05559,
+    "pct": 0.93058,
+    "product": "Core",
+    "ransomware": "Unknown",
+    "shortDescription": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
+    "vendorProject": "Drupal",
+    "vulnerabilityName": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-129243",
+    "dateAdded": "2026-11-27",
+    "dueDate": "2026-11-30",
+    "epss": 0.71195,
+    "pct": 0.99419,
+    "product": "GeoServer",
+    "ransomware": "Unknown",
+    "shortDescription": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+    "vendorProject": "OSGeo",
+    "vulnerabilityName": "OSGeo GeoServer Incorrect Authorization Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-120705",
+    "dateAdded": "2026-11-27",
+    "dueDate": "2026-11-30",
+    "epss": 0.22743,
+    "pct": 0.97783,
+    "product": "GeoServer",
+    "ransomware": "Unknown",
+    "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+    "vendorProject": "OSGeo",
+    "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability"
+   }
+  ],
+  "padded": false
+ },
+ "nvd": {
+  "error": null,
+  "shown": [
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.03277,
+    "id": "CVE-2026-142709",
+    "in_kev": false,
+    "pct": 0.88807,
+    "published": "2026-12-03",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-94"
+    ],
+    "desc": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insufficient sanitization of the atts parameter, where sanitize_text_field() and esc_attr() fail to strip the ']' character, allowing shortcode attribute breakout before do_shortcode() execution. This makes it possible for unauthenticated attackers to execute code on the server. The only authorization gate is a nonce verified via check_ajax_referer(), but that nonce is emitted to every frontend page for anonymous visitors via wp_localize_script, rendering it ineffective as an access control.",
+    "epss": 0.0169,
+    "id": "CVE-2026-141455",
+    "in_kev": false,
+    "pct": 0.77842,
+    "published": "2026-12-03",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-863"
+    ],
+    "desc": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "epss": 0.01637,
+    "id": "CVE-2026-13136",
+    "in_kev": false,
+    "pct": 0.77142,
+    "published": "2026-12-03",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-122"
+    ],
+    "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
+    "epss": 0.01035,
+    "id": "CVE-2026-119106",
+    "in_kev": false,
+    "pct": 0.64938,
+    "published": "2026-12-03",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-502"
+    ],
+    "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
+    "epss": 0.01025,
+    "id": "CVE-2026-137330",
+    "in_kev": false,
+    "pct": 0.64659,
+    "published": "2026-12-02",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-798"
+    ],
+    "desc": "ToolJet before 3.21.96-LTS contains a hard-coded credentials vulnerability where the Helm chart values.yaml sets secret_key_base and lockbox_key to a static published constant. Unauthenticated attackers can sign session tokens with the known key to impersonate any user and decrypt all stored datasource credentials.",
+    "epss": 0.00954,
+    "id": "CVE-2026-137963",
+    "in_kev": false,
+    "pct": 0.62525,
+    "published": "2026-11-27",
+    "score": 9.8,
+    "scored_by": "NVD"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-89"
+    ],
+    "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "epss": 0.00886,
+    "id": "CVE-2026-19214",
+    "in_kev": false,
+    "pct": 0.60481,
+    "published": "2026-12-03",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-89"
+    ],
+    "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "epss": 0.00886,
+    "id": "CVE-2026-19215",
+    "in_kev": false,
+    "pct": 0.60482,
+    "published": "2026-12-03",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-89"
+    ],
+    "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "epss": 0.00886,
+    "id": "CVE-2026-19216",
+    "in_kev": false,
+    "pct": 0.60481,
+    "published": "2026-12-03",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-125"
+    ],
+    "desc": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc that mishandles requests prefixed with CRLFCRLF. Remote unauthenticated attackers can make getContent() return up to 64 KB of heap memory, leaking other connections' Authorization and Cookie headers or crashing the server.",
+    "epss": 0.00881,
+    "id": "CVE-2026-142097",
+    "in_kev": false,
+    "pct": 0.60343,
+    "published": "2026-12-02",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-338"
+    ],
+    "desc": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "epss": 0.00811,
+    "id": "CVE-2025-15660",
+    "in_kev": false,
+    "pct": 0.5824,
+    "published": "2026-12-03",
+    "score": 9.6,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-89"
+    ],
+    "desc": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "epss": 0.00779,
+    "id": "CVE-2026-18919",
+    "in_kev": false,
+    "pct": 0.57225,
+    "published": "2026-12-03",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-862"
+    ],
+    "desc": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
+    "epss": 0.00647,
+    "id": "CVE-2026-13660",
+    "in_kev": false,
+    "pct": 0.52421,
+    "published": "2026-12-03",
+    "score": 9.6,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-1391"
+    ],
+    "desc": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
+    "epss": 0.00616,
+    "id": "CVE-2026-60051",
+    "in_kev": false,
+    "pct": 0.50981,
+    "published": "2026-12-03",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-266",
+     "CWE-269"
+    ],
+    "desc": "A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_init Service. Executing a manipulation can lead to improper privilege management. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.00445,
+    "id": "CVE-2026-142475",
+    "in_kev": false,
+    "pct": 0.40476,
+    "published": "2026-12-03",
+    "score": 9.9,
+    "scored_by": "CNA"
+   }
+  ],
+  "total": 21
+ },
+ "schema": 1,
+ "window_days": 7
+}
