@@ -1,13 +1,25 @@
 {
  "edition": "2026-12-04",
  "epss_date": "2026-12-03",
- "generated_utc": "2026-12-03T21:45:40Z",
+ "generated_utc": "2026-12-04T11:13:24Z",
  "kev": {
-  "catalogVersion": "2026.11.30",
-  "count": 1810,
-  "dateReleased": "2026-11-30T19:44:39.2733Z",
-  "due_soon": 1,
+  "catalogVersion": "2026.12.03",
+  "count": 1811,
+  "dateReleased": "2026-12-03T17:50:29.3601Z",
+  "due_soon": 0,
   "items": [
+   {
+    "cveID": "CVE-2026-87887",
+    "dateAdded": "2026-12-03",
+    "dueDate": "2026-12-17",
+    "epss": null,
+    "pct": null,
+    "product": "Acronis Backup",
+    "ransomware": "Unknown",
+    "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+    "vendorProject": "Acronis",
+    "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability"
+   },
    {
     "cveID": "CVE-2026-125160",
     "dateAdded": "2026-11-30",
@@ -55,21 +67,9 @@
     "shortDescription": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
     "vendorProject": "OSGeo",
     "vulnerabilityName": "OSGeo GeoServer Incorrect Authorization Vulnerability"
-   },
-   {
-    "cveID": "CVE-2026-120705",
-    "dateAdded": "2026-11-27",
-    "dueDate": "2026-11-30",
-    "epss": 0.22743,
-    "pct": 0.97783,
-    "product": "GeoServer",
-    "ransomware": "Unknown",
-    "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-    "vendorProject": "OSGeo",
-    "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability"
    }
   ],
-  "padded": false
+  "padded": true
  },
  "nvd": {
   "error": null,
@@ -115,34 +115,6 @@
     "pct": 0.77142,
     "published": "2026-12-03",
     "score": 10.0,
-    "scored_by": "CNA"
-   },
-   {
-    "cvss_version": "3.1",
-    "cwes": [
-     "CWE-122"
-    ],
-    "desc": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
-    "epss": 0.01035,
-    "id": "CVE-2026-119106",
-    "in_kev": false,
-    "pct": 0.64938,
-    "published": "2026-12-03",
-    "score": 9.8,
-    "scored_by": "CNA"
-   },
-   {
-    "cvss_version": "3.1",
-    "cwes": [
-     "CWE-502"
-    ],
-    "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
-    "epss": 0.01025,
-    "id": "CVE-2026-137330",
-    "in_kev": false,
-    "pct": 0.64659,
-    "published": "2026-12-02",
-    "score": 9.8,
     "scored_by": "CNA"
    },
    {
@@ -285,9 +257,37 @@
     "published": "2026-12-03",
     "score": 9.9,
     "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-863"
+    ],
+    "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+    "epss": null,
+    "id": "CVE-2026-133300",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-04",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-434"
+    ],
+    "desc": "Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route. Attackers can send a PHP file as the 'audio' parameter with an audio Content-Type, bypassing disabled type checks, then request it from wp-content/uploads to execute code as the web server user.",
+    "epss": null,
+    "id": "CVE-2026-143966",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-03",
+    "score": 9.8,
+    "scored_by": "CNA"
    }
   ],
-  "total": 21
+  "total": 19
  },
  "schema": 1,
  "window_days": 7
