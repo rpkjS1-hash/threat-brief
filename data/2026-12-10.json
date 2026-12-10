@@ -1,0 +1,357 @@
+{
+ "edition": "2026-12-10",
+ "epss_date": "2026-12-09",
+ "generated_utc": "2026-12-10T10:43:39Z",
+ "kev": {
+  "catalogVersion": "2026.12.09",
+  "count": 1821,
+  "dateReleased": "2026-12-09T20:16:27.4496Z",
+  "due_soon": 5,
+  "items": [
+   {
+    "cveID": "CVE-2026-145717",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": null,
+    "pct": null,
+    "product": "BIG-IP APM",
+    "ransomware": "Unknown",
+    "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+    "vendorProject": "F5",
+    "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-144435",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-23",
+    "epss": null,
+    "pct": null,
+    "product": "AI Guardrails and Red Team",
+    "ransomware": "Unknown",
+    "shortDescription": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+    "vendorProject": "F5",
+    "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-142748",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.09176,
+    "pct": 0.95507,
+    "product": ".NET Framework",
+    "ransomware": "Unknown",
+    "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-131530",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": null,
+    "pct": null,
+    "product": "Secure Email Gateway",
+    "ransomware": "Unknown",
+    "shortDescription": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+    "vendorProject": "Cisco",
+    "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-52910",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.00157,
+    "pct": 0.04979,
+    "product": "Kernel",
+    "ransomware": "Unknown",
+    "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+    "vendorProject": "Linux",
+    "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-23871",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-23",
+    "epss": 0.0048,
+    "pct": 0.43144,
+    "product": "WhatsApp",
+    "ransomware": "Unknown",
+    "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+    "vendorProject": "Meta Platforms",
+    "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-145693",
+    "dateAdded": "2026-12-07",
+    "dueDate": "2026-12-10",
+    "epss": 0.03058,
+    "pct": 0.88142,
+    "product": "Exchange Server",
+    "ransomware": "Unknown",
+    "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-139934",
+    "dateAdded": "2026-12-04",
+    "dueDate": "2026-12-07",
+    "epss": 0.09728,
+    "pct": 0.95693,
+    "product": "Azure API Management (APIM)",
+    "ransomware": "Unknown",
+    "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-80326",
+    "dateAdded": "2026-12-04",
+    "dueDate": "2026-12-07",
+    "epss": 0.02527,
+    "pct": 0.85565,
+    "product": "PingIDM",
+    "ransomware": "Unknown",
+    "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+    "vendorProject": "Ping Identity",
+    "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-80325",
+    "dateAdded": "2026-12-04",
+    "dueDate": "2026-12-07",
+    "epss": 0.32436,
+    "pct": 0.98391,
+    "product": "PingIDM",
+    "ransomware": "Unknown",
+    "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+    "vendorProject": "Ping Identity",
+    "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
+   }
+  ],
+  "padded": false
+ },
+ "nvd": {
+  "error": null,
+  "shown": [
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/formWlbasic of the component Web-based Configuration Interface. Such manipulation of the argument rootAPmac leads to os command injection. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.0382,
+    "id": "CVE-2026-143935",
+    "in_kev": false,
+    "pct": 0.9049,
+    "published": "2026-12-03",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-122"
+    ],
+    "desc": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
+    "epss": 0.0162,
+    "id": "CVE-2026-145700",
+    "in_kev": false,
+    "pct": 0.77141,
+    "published": "2026-12-08",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-863"
+    ],
+    "desc": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+    "epss": 0.01499,
+    "id": "CVE-2026-133300",
+    "in_kev": false,
+    "pct": 0.7539,
+    "published": "2026-12-04",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "epss": 0.01271,
+    "id": "CVE-2026-145892",
+    "in_kev": false,
+    "pct": 0.711,
+    "published": "2026-12-07",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-94"
+    ],
+    "desc": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to 256 bytes from the network receive buffer causing high impact on confidentiality and availability. Integrity is not impacted.",
+    "epss": 0.0108,
+    "id": "CVE-2026-120172",
+    "in_kev": false,
+    "pct": 0.66549,
+    "published": "2026-12-08",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-918"
+    ],
+    "desc": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitation of this issue does not require user interaction. Scope is changed.",
+    "epss": 0.01025,
+    "id": "CVE-2026-132874",
+    "in_kev": false,
+    "pct": 0.65007,
+    "published": "2026-12-08",
+    "score": 9.6,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-288"
+    ],
+    "desc": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests without a User-Agent header. The token and session check is skipped when the User-Agent header is absent, allowing attackers to read site configuration, create administrator accounts and roles, and alter fuel loading gantry parameters and safety interlocks.",
+    "epss": 0.00984,
+    "id": "CVE-2026-76636",
+    "in_kev": false,
+    "pct": 0.63788,
+    "published": "2026-12-08",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-288"
+    ],
+    "desc": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws to read arbitrary files and obtain a gem user shell with passwordless sudo to root.",
+    "epss": 0.00938,
+    "id": "CVE-2026-147579",
+    "in_kev": false,
+    "pct": 0.62388,
+    "published": "2026-12-08",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-306"
+    ],
+    "desc": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
+    "epss": 0.00925,
+    "id": "CVE-2026-137830",
+    "in_kev": false,
+    "pct": 0.61931,
+    "published": "2026-12-08",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results in stack-based buffer overflow. The attack can be initiated remotely.",
+    "epss": 0.00836,
+    "id": "CVE-2026-147356",
+    "in_kev": false,
+    "pct": 0.59284,
+    "published": "2026-12-08",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. Executing a manipulation of the argument pskValue can lead to stack-based buffer overflow. The attack can be launched remotely.",
+    "epss": 0.00836,
+    "id": "CVE-2026-147357",
+    "in_kev": false,
+    "pct": 0.59285,
+    "published": "2026-12-08",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation of the argument url1 leads to stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
+    "epss": 0.00836,
+    "id": "CVE-2026-147360",
+    "in_kev": false,
+    "pct": 0.59284,
+    "published": "2026-12-08",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-306"
+    ],
+    "desc": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
+    "epss": 0.00696,
+    "id": "CVE-2026-18160",
+    "in_kev": false,
+    "pct": 0.54633,
+    "published": "2026-12-03",
+    "score": 9.6,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-1188"
+    ],
+    "desc": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
+    "epss": 0.00689,
+    "id": "CVE-2026-148486",
+    "in_kev": false,
+    "pct": 0.5441,
+    "published": "2026-12-09",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-89"
+    ],
+    "desc": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+    "epss": 0.00643,
+    "id": "CVE-2026-146462",
+    "in_kev": false,
+    "pct": 0.52446,
+    "published": "2026-12-08",
+    "score": 9.8,
+    "scored_by": "CNA"
+   }
+  ],
+  "total": 30
+ },
+ "schema": 1,
+ "window_days": 7
+}
