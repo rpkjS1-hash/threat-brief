@@ -1,0 +1,369 @@
+{
+ "edition": "2026-12-11",
+ "epss_date": "2026-12-10",
+ "generated_utc": "2026-12-11T11:44:49Z",
+ "kev": {
+  "catalogVersion": "2026.12.10",
+  "count": 1825,
+  "dateReleased": "2026-12-10T20:48:33.5411Z",
+  "due_soon": 8,
+  "items": [
+   {
+    "cveID": "CVE-2026-147577",
+    "dateAdded": "2026-12-10",
+    "dueDate": "2026-12-13",
+    "epss": 0.00991,
+    "pct": 0.64033,
+    "product": "FortiAnalyzer and FortiManager",
+    "ransomware": "Unknown",
+    "shortDescription": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+    "vendorProject": "Fortinet",
+    "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-136858",
+    "dateAdded": "2026-12-10",
+    "dueDate": "2026-12-13",
+    "epss": 0.01662,
+    "pct": 0.77767,
+    "product": "TeamCity",
+    "ransomware": "Unknown",
+    "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+    "vendorProject": "JetBrains",
+    "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-105519",
+    "dateAdded": "2026-12-10",
+    "dueDate": "2026-12-13",
+    "epss": null,
+    "pct": null,
+    "product": "Windows",
+    "ransomware": "Unknown",
+    "shortDescription": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-0342",
+    "dateAdded": "2026-12-10",
+    "dueDate": "2026-12-24",
+    "epss": 0.00426,
+    "pct": 0.38758,
+    "product": "PAN-OS",
+    "ransomware": "Unknown",
+    "shortDescription": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+    "vendorProject": "Palo Alto Networks",
+    "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-145717",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.04357,
+    "pct": 0.91608,
+    "product": "BIG-IP APM",
+    "ransomware": "Unknown",
+    "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+    "vendorProject": "F5",
+    "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-144435",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-23",
+    "epss": 0.0249,
+    "pct": 0.85346,
+    "product": "AI Guardrails and Red Team",
+    "ransomware": "Unknown",
+    "shortDescription": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+    "vendorProject": "F5",
+    "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-142748",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.99064,
+    "pct": 0.99933,
+    "product": ".NET Framework",
+    "ransomware": "Known",
+    "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-131530",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.02379,
+    "pct": 0.84616,
+    "product": "Secure Email Gateway",
+    "ransomware": "Unknown",
+    "shortDescription": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+    "vendorProject": "Cisco",
+    "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-52910",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.00407,
+    "pct": 0.37046,
+    "product": "Kernel",
+    "ransomware": "Unknown",
+    "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+    "vendorProject": "Linux",
+    "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-23871",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-23",
+    "epss": 0.01474,
+    "pct": 0.74997,
+    "product": "WhatsApp",
+    "ransomware": "Unknown",
+    "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+    "vendorProject": "Meta Platforms",
+    "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-145693",
+    "dateAdded": "2026-12-07",
+    "dueDate": "2026-12-10",
+    "epss": 0.03058,
+    "pct": 0.88163,
+    "product": "Exchange Server",
+    "ransomware": "Unknown",
+    "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
+   }
+  ],
+  "padded": false
+ },
+ "nvd": {
+  "error": null,
+  "shown": [
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-78"
+    ],
+    "desc": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single token. Attackers can submit a crafted versionCommand such as node\\ -e\\ require(...) to defeat the SAFE_VERSION_PROBE_ARG check and achieve remote command execution via execFileSync with shell:true on the server node.",
+    "epss": 0.02525,
+    "id": "CVE-2026-149132",
+    "in_kev": false,
+    "pct": 0.85569,
+    "published": "2026-12-09",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-94"
+    ],
+    "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the OpenL XlsBinder over each uploaded workbook, which evaluates Constants table cell values as Java expressions, and /web/public/** is served with authentication disabled, so attackers can run operating system commands as the OpenL service account.",
+    "epss": 0.02201,
+    "id": "CVE-2026-147792",
+    "in_kev": false,
+    "pct": 0.83333,
+    "published": "2026-12-09",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-917"
+    ],
+    "desc": "OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under /faces/pages/public/. The dispatcher matches any request URI containing /tableEditor/, concatenates the remaining path into a Jakarta EL method expression and evaluates it, and /faces/pages/public/** is served with authentication disabled, so attackers can invoke arbitrary Java methods and run operating system commands as the OpenL service account.",
+    "epss": 0.02034,
+    "id": "CVE-2026-147791",
+    "in_kev": false,
+    "pct": 0.81954,
+    "published": "2026-12-09",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "epss": 0.01271,
+    "id": "CVE-2026-145892",
+    "in_kev": false,
+    "pct": 0.71144,
+    "published": "2026-12-07",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-306"
+    ],
+    "desc": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
+    "epss": 0.00925,
+    "id": "CVE-2026-137830",
+    "in_kev": false,
+    "pct": 0.61964,
+    "published": "2026-12-08",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation of the argument url1 leads to stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
+    "epss": 0.00836,
+    "id": "CVE-2026-147360",
+    "in_kev": false,
+    "pct": 0.59314,
+    "published": "2026-12-08",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-1188"
+    ],
+    "desc": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
+    "epss": 0.00689,
+    "id": "CVE-2026-148486",
+    "in_kev": false,
+    "pct": 0.54393,
+    "published": "2026-12-09",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-347"
+    ],
+    "desc": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persistently.",
+    "epss": 0.00637,
+    "id": "CVE-2026-143944",
+    "in_kev": false,
+    "pct": 0.52177,
+    "published": "2026-12-08",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-863"
+    ],
+    "desc": "In JetBrains YouTrack before 2026.3.21046, improper authorization in user merging allowed privilege escalation to system administrator",
+    "epss": 0.0047,
+    "id": "CVE-2026-146677",
+    "in_kev": false,
+    "pct": 0.42348,
+    "published": "2026-12-07",
+    "score": 9.9,
+    "scored_by": "NVD"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used.",
+    "epss": null,
+    "id": "CVE-2026-149307",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-10",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads to os command injection. It is possible to launch the attack remotely. The exploit is publicly available and might be used.",
+    "epss": null,
+    "id": "CVE-2026-149308",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-10",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized.",
+    "epss": null,
+    "id": "CVE-2026-149309",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-10",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-749"
+    ],
+    "desc": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
+    "epss": null,
+    "id": "CVE-2026-28333",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-10",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-502"
+    ],
+    "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it is served to unauthenticated visitors via wp_ajax_nopriv_ and gated only by a nonce emitted on the public booking page). The submitted appointment JSON is JSON-decoded without sanitizing its 'ID' or 'meta' fields; supplying a non-empty integer 'ID' routes Appointment_Model::save() to update_appointment(), which calls maybe_unserialize() on each attacker-controlled meta value (includes/resources/appointment-model.php:448) — a live object-injection sink. This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site; where such a gadget is present (e.g. GuzzleHttp\\Cookie\\FileCookieJar) it may allow actions such as arbitrary file deletion, sensitive data retrieval, or remote code execution depending on the chain. Preconditions: the companion plugin JetEngine must be active (JetAppointment is inert without it), and the sink is reached only after a booking that passes the form's validation (a valid, available slot) — i.e. a completed booking carrying the attacker's meta, not merely a non-empty 'ID'.",
+    "epss": null,
+    "id": "CVE-2026-144346",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-11",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-89"
+    ],
+    "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
+    "epss": null,
+    "id": "CVE-2026-80468",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-10",
+    "score": 9.8,
+    "scored_by": "CNA"
+   }
+  ],
+  "total": 21
+ },
+ "schema": 1,
+ "window_days": 7
+}
