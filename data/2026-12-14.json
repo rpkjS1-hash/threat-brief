@@ -1,0 +1,370 @@
+{
+ "edition": "2026-12-14",
+ "epss_date": "2026-12-13",
+ "generated_utc": "2026-12-14T10:09:57Z",
+ "kev": {
+  "catalogVersion": "2026.12.11",
+  "count": 1826,
+  "dateReleased": "2026-12-11T20:18:40.5654Z",
+  "due_soon": 3,
+  "items": [
+   {
+    "cveID": "CVE-2026-140097",
+    "dateAdded": "2026-12-11",
+    "dueDate": "2026-12-14",
+    "epss": 0.04264,
+    "pct": 0.91567,
+    "product": "Vite",
+    "ransomware": "Unknown",
+    "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+    "vendorProject": "Vite",
+    "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-147577",
+    "dateAdded": "2026-12-10",
+    "dueDate": "2026-12-13",
+    "epss": 0.04002,
+    "pct": 0.91066,
+    "product": "FortiAnalyzer and FortiManager",
+    "ransomware": "Unknown",
+    "shortDescription": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+    "vendorProject": "Fortinet",
+    "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-136858",
+    "dateAdded": "2026-12-10",
+    "dueDate": "2026-12-13",
+    "epss": 0.10789,
+    "pct": 0.96085,
+    "product": "TeamCity",
+    "ransomware": "Unknown",
+    "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+    "vendorProject": "JetBrains",
+    "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-105519",
+    "dateAdded": "2026-12-10",
+    "dueDate": "2026-12-13",
+    "epss": 0.55467,
+    "pct": 0.99101,
+    "product": "Windows",
+    "ransomware": "Unknown",
+    "shortDescription": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-0342",
+    "dateAdded": "2026-12-10",
+    "dueDate": "2026-12-24",
+    "epss": 0.01611,
+    "pct": 0.77195,
+    "product": "PAN-OS",
+    "ransomware": "Unknown",
+    "shortDescription": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+    "vendorProject": "Palo Alto Networks",
+    "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-145717",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.1246,
+    "pct": 0.96451,
+    "product": "BIG-IP APM",
+    "ransomware": "Unknown",
+    "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+    "vendorProject": "F5",
+    "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-144435",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-23",
+    "epss": 0.0249,
+    "pct": 0.85453,
+    "product": "AI Guardrails and Red Team",
+    "ransomware": "Unknown",
+    "shortDescription": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+    "vendorProject": "F5",
+    "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-142748",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.9999,
+    "pct": 0.99987,
+    "product": ".NET Framework",
+    "ransomware": "Known",
+    "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-131530",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.09974,
+    "pct": 0.95852,
+    "product": "Secure Email Gateway",
+    "ransomware": "Unknown",
+    "shortDescription": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+    "vendorProject": "Cisco",
+    "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-52910",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-12",
+    "epss": 0.00665,
+    "pct": 0.53469,
+    "product": "Kernel",
+    "ransomware": "Unknown",
+    "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+    "vendorProject": "Linux",
+    "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-23871",
+    "dateAdded": "2026-12-09",
+    "dueDate": "2026-12-23",
+    "epss": 0.01586,
+    "pct": 0.76853,
+    "product": "WhatsApp",
+    "ransomware": "Unknown",
+    "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+    "vendorProject": "Meta Platforms",
+    "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability"
+   }
+  ],
+  "padded": false
+ },
+ "nvd": {
+  "error": null,
+  "shown": [
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_addr results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used.",
+    "epss": 0.03322,
+    "id": "CVE-2026-149307",
+    "in_kev": false,
+    "pct": 0.89229,
+    "published": "2026-12-10",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "4.0",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.03277,
+    "id": "CVE-2026-150428",
+    "in_kev": false,
+    "pct": 0.89072,
+    "published": "2026-12-12",
+    "score": 9.4,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized.",
+    "epss": 0.02566,
+    "id": "CVE-2026-149309",
+    "in_kev": false,
+    "pct": 0.85932,
+    "published": "2026-12-10",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-78"
+    ],
+    "desc": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single token. Attackers can submit a crafted versionCommand such as node\\ -e\\ require(...) to defeat the SAFE_VERSION_PROBE_ARG check and achieve remote command execution via execFileSync with shell:true on the server node.",
+    "epss": 0.02525,
+    "id": "CVE-2026-149132",
+    "in_kev": false,
+    "pct": 0.85677,
+    "published": "2026-12-09",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-94"
+    ],
+    "desc": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison, XlsDiff2 runs the OpenL XlsBinder over each uploaded workbook, which evaluates Constants table cell values as Java expressions, and /web/public/** is served with authentication disabled, so attackers can run operating system commands as the OpenL service account.",
+    "epss": 0.02201,
+    "id": "CVE-2026-147792",
+    "in_kev": false,
+    "pct": 0.83452,
+    "published": "2026-12-09",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-502"
+    ],
+    "desc": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without authentication (it is served to unauthenticated visitors via wp_ajax_nopriv_ and gated only by a nonce emitted on the public booking page). The submitted appointment JSON is JSON-decoded without sanitizing its 'ID' or 'meta' fields; supplying a non-empty integer 'ID' routes Appointment_Model::save() to update_appointment(), which calls maybe_unserialize() on each attacker-controlled meta value (includes/resources/appointment-model.php:448) — a live object-injection sink. This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site; where such a gadget is present (e.g. GuzzleHttp\\Cookie\\FileCookieJar) it may allow actions such as arbitrary file deletion, sensitive data retrieval, or remote code execution depending on the chain. Preconditions: the companion plugin JetEngine must be active (JetAppointment is inert without it), and the sink is reached only after a booking that passes the form's validation (a valid, available slot) — i.e. a completed booking carrying the attacker's meta, not merely a non-empty 'ID'.",
+    "epss": 0.01906,
+    "id": "CVE-2026-144346",
+    "in_kev": false,
+    "pct": 0.80816,
+    "published": "2026-12-11",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "epss": 0.01271,
+    "id": "CVE-2026-145892",
+    "in_kev": false,
+    "pct": 0.71272,
+    "published": "2026-12-07",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "4.0",
+    "cwes": [
+     "CWE-697"
+    ],
+    "desc": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped IPv6 addresses that fail string comparison against IPv4 block entries, letting SecurityMiddleware forward requests to downstream services.",
+    "epss": 0.01179,
+    "id": "CVE-2026-149991",
+    "in_kev": false,
+    "pct": 0.69179,
+    "published": "2026-12-11",
+    "score": 9.3,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-287",
+     "CWE-306"
+    ],
+    "desc": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.01008,
+    "id": "CVE-2026-150421",
+    "in_kev": false,
+    "pct": 0.64662,
+    "published": "2026-12-12",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-347"
+    ],
+    "desc": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+    "epss": 0.00994,
+    "id": "CVE-2026-139933",
+    "in_kev": false,
+    "pct": 0.64238,
+    "published": "2026-12-10",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-434"
+    ],
+    "desc": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.",
+    "epss": 0.00954,
+    "id": "CVE-2025-8387",
+    "in_kev": false,
+    "pct": 0.63018,
+    "published": "2026-12-12",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.00945,
+    "id": "CVE-2026-150458",
+    "in_kev": false,
+    "pct": 0.62724,
+    "published": "2026-12-13",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-1188"
+    ],
+    "desc": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
+    "epss": 0.00936,
+    "id": "CVE-2026-148486",
+    "in_kev": false,
+    "pct": 0.62466,
+    "published": "2026-12-09",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-306"
+    ],
+    "desc": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
+    "epss": 0.00925,
+    "id": "CVE-2026-137830",
+    "in_kev": false,
+    "pct": 0.62089,
+    "published": "2026-12-08",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-22"
+    ],
+    "desc": "Incus before 7.7.0 contains a path traversal and symlink-following vulnerability that allows project-scoped clients to read and write arbitrary host files as root through backups, image publishing, storage volumes and migration. Attackers can swap directories for symlinks during volume walks, abuse unvalidated image fingerprints or snapshot names, or race unpacks to fully compromise the host and its instances.",
+    "epss": 0.00858,
+    "id": "CVE-2026-150340",
+    "in_kev": false,
+    "pct": 0.60121,
+    "published": "2026-12-11",
+    "score": 9.9,
+    "scored_by": "CNA"
+   }
+  ],
+  "total": 39
+ },
+ "schema": 1,
+ "window_days": 7
+}
