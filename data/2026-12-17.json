@@ -1,0 +1,539 @@
+{
+ "edition": "2026-12-17",
+ "epss_date": "2026-12-16",
+ "generated_utc": "2026-12-17T02:44:19Z",
+ "kev": {
+  "catalogVersion": "2026.12.16",
+  "count": 1850,
+  "dateReleased": "2026-12-16T20:17:57.528Z",
+  "due_soon": 21,
+  "items": [
+   {
+    "cveID": "CVE-2026-145705",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.76908,
+    "pct": 0.99562,
+    "product": "Windows",
+    "ransomware": "Unknown",
+    "shortDescription": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft Windows Out-of-bounds Read Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-142383",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.02469,
+    "pct": 0.85287,
+    "product": "FortiWeb",
+    "ransomware": "Unknown",
+    "shortDescription": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "vendorProject": "Fortinet",
+    "vulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-131524",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": null,
+    "pct": null,
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "ransomware": "Unknown",
+    "shortDescription": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "vendorProject": "Cisco",
+    "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-120017",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.0044,
+    "pct": 0.39881,
+    "product": "NetWeaver AS ABAP and ABAP Platform",
+    "ransomware": "Unknown",
+    "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+    "vendorProject": "SAP",
+    "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-86934",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.00315,
+    "pct": 0.261,
+    "product": "FileMaker Server",
+    "ransomware": "Unknown",
+    "shortDescription": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+    "vendorProject": "Claris",
+    "vulnerabilityName": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-58073",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.00317,
+    "pct": 0.26279,
+    "product": "Service Provider Console",
+    "ransomware": "Unknown",
+    "shortDescription": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+    "vendorProject": "Veeam",
+    "vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-58072",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.00474,
+    "pct": 0.42537,
+    "product": "Service Provider Console",
+    "ransomware": "Unknown",
+    "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+    "vendorProject": "Veeam",
+    "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-41225",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.00367,
+    "pct": 0.32401,
+    "product": "BIG-IP",
+    "ransomware": "Unknown",
+    "shortDescription": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+    "vendorProject": "F5",
+    "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-54249",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-30",
+    "epss": 0.02248,
+    "pct": 0.83772,
+    "product": "Experience Manager",
+    "ransomware": "Unknown",
+    "shortDescription": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+    "vendorProject": "Adobe",
+    "vulnerabilityName": "Adobe Experience Manager Server-Side Request Forgery Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-46337",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.00771,
+    "pct": 0.57396,
+    "product": "ADOdb",
+    "ransomware": "Unknown",
+    "shortDescription": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+    "vendorProject": "ADOdb",
+    "vulnerabilityName": "ADOdb SQL Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-29927",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.99225,
+    "pct": 0.99937,
+    "product": "Next.js",
+    "ransomware": "Unknown",
+    "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+    "vendorProject": "Vercel",
+    "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-4576",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.00648,
+    "pct": 0.52672,
+    "product": "Portal and DXP",
+    "ransomware": "Unknown",
+    "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+    "vendorProject": "Liferay",
+    "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-4388",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.03895,
+    "pct": 0.90748,
+    "product": "Portal and DXP",
+    "ransomware": "Unknown",
+    "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+    "vendorProject": "Liferay",
+    "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-4123",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-30",
+    "epss": 0.97396,
+    "pct": 0.99898,
+    "product": "Grafana",
+    "ransomware": "Unknown",
+    "shortDescription": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+    "vendorProject": "Grafana",
+    "vulnerabilityName": "Grafana Cross-Site Scripting and Open Redirect Vulnerability"
+   },
+   {
+    "cveID": "CVE-2024-38474",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.02456,
+    "pct": 0.85204,
+    "product": "HTTP Server",
+    "ransomware": "Unknown",
+    "shortDescription": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+    "vendorProject": "Apache",
+    "vulnerabilityName": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability"
+   },
+   {
+    "cveID": "CVE-2024-37152",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.02348,
+    "pct": 0.84501,
+    "product": "Argo CD",
+    "ransomware": "Unknown",
+    "shortDescription": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+    "vendorProject": "Argo Project",
+    "vulnerabilityName": "Argo Project Argo CD Improper Authentication Vulnerability"
+   },
+   {
+    "cveID": "CVE-2024-25608",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-30",
+    "epss": 0.00968,
+    "pct": 0.635,
+    "product": "Portal and DXP",
+    "ransomware": "Unknown",
+    "shortDescription": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+    "vendorProject": "Liferay",
+    "vulnerabilityName": "Liferay Portal and DXP Open Redirect Vulnerability"
+   },
+   {
+    "cveID": "CVE-2024-3157",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-30",
+    "epss": 0.00857,
+    "pct": 0.60125,
+    "product": "Chromium",
+    "ransomware": "Unknown",
+    "shortDescription": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+    "vendorProject": "Google",
+    "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability"
+   },
+   {
+    "cveID": "CVE-2023-45648",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.05883,
+    "pct": 0.93535,
+    "product": "Tomcat",
+    "ransomware": "Unknown",
+    "shortDescription": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+    "vendorProject": "Apache",
+    "vulnerabilityName": "Apache Tomcat Improper Input Validation Vulnerability"
+   },
+   {
+    "cveID": "CVE-2022-32793",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.0119,
+    "pct": 0.69458,
+    "product": "Multiple Products",
+    "ransomware": "Unknown",
+    "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+    "vendorProject": "Apple",
+    "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+   },
+   {
+    "cveID": "CVE-2022-26771",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.01104,
+    "pct": 0.6736,
+    "product": "Multiple Products",
+    "ransomware": "Unknown",
+    "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+    "vendorProject": "Apple",
+    "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+   },
+   {
+    "cveID": "CVE-2022-0342",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.94874,
+    "pct": 0.99861,
+    "product": "Multiple Firewalls",
+    "ransomware": "Unknown",
+    "shortDescription": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+    "vendorProject": "Zyxel",
+    "vulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-142119",
+    "dateAdded": "2026-12-15",
+    "dueDate": "2026-12-18",
+    "epss": 0.26456,
+    "pct": 0.9809,
+    "product": "Workspace",
+    "ransomware": "Unknown",
+    "shortDescription": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+    "vendorProject": "ONLYOFFICE",
+    "vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-123903",
+    "dateAdded": "2026-12-15",
+    "dueDate": "2026-12-18",
+    "epss": 0.8524,
+    "pct": 0.9972,
+    "product": "VMware vCenter Server",
+    "ransomware": "Unknown",
+    "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+    "vendorProject": "Broadcom",
+    "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-140097",
+    "dateAdded": "2026-12-11",
+    "dueDate": "2026-12-14",
+    "epss": 0.56382,
+    "pct": 0.99093,
+    "product": "Vite",
+    "ransomware": "Unknown",
+    "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+    "vendorProject": "Vite",
+    "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability"
+   }
+  ],
+  "padded": false
+ },
+ "nvd": {
+  "error": null,
+  "shown": [
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.",
+    "epss": 0.03029,
+    "id": "CVE-2026-152163",
+    "in_kev": false,
+    "pct": 0.88125,
+    "published": "2026-12-15",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
+    "epss": 0.02802,
+    "id": "CVE-2026-151302",
+    "in_kev": false,
+    "pct": 0.87159,
+    "published": "2026-12-14",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.",
+    "epss": 0.02514,
+    "id": "CVE-2026-152164",
+    "in_kev": false,
+    "pct": 0.8558,
+    "published": "2026-12-15",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.02337,
+    "id": "CVE-2026-151104",
+    "in_kev": false,
+    "pct": 0.8442,
+    "published": "2026-12-14",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.02292,
+    "id": "CVE-2026-152160",
+    "in_kev": false,
+    "pct": 0.84096,
+    "published": "2026-12-15",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-653"
+    ],
+    "desc": "Imperial College London WACC Reference Compiler, as deployed prior to the December 2026 sandboxing of emulated programs, runs user-submitted programs in the Emulate output mode of its /compile/plain HTTP API without isolating them from the host, which allows a remote unauthenticated attacker to execute arbitrary commands on the host running the service. An attacker can submit a crafted WACC program that uses a dangling reference to a freed pair, which the language runtime permits, to gain an arbitrary native read/write primitive in the emulated process and hijack control flow; because the emulated process ran with the service's privileges and host access, this resulted in command execution on the server. The maintainer addressed this by running emulated programs in an unprivileged bubblewrap sandbox with no network access, a read-only filesystem, resource limits, and a system call filter.",
+    "epss": 0.0198,
+    "id": "CVE-2026-112349",
+    "in_kev": false,
+    "pct": 0.81563,
+    "published": "2026-12-15",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-287",
+     "CWE-306"
+    ],
+    "desc": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+    "epss": 0.01052,
+    "id": "CVE-2026-151623",
+    "in_kev": false,
+    "pct": 0.65922,
+    "published": "2026-12-15",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-22"
+    ],
+    "desc": "EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in the thumbrename rename callback that lets Telegram users move files outside their download directory. Attackers can reply with crafted filenames passed unsanitized to shutil.move() and send_file() to overwrite bot configuration or code and delete arbitrary files and directories.",
+    "epss": 0.01038,
+    "id": "CVE-2026-152638",
+    "in_kev": false,
+    "pct": 0.65526,
+    "published": "2026-12-15",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-287",
+     "CWE-306"
+    ],
+    "desc": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
+    "epss": 0.00997,
+    "id": "CVE-2026-151621",
+    "in_kev": false,
+    "pct": 0.6434,
+    "published": "2026-12-15",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-287"
+    ],
+    "desc": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the request's 'openid.claimed_id' parameter, and not stopping when the returned identity is not a Steam identity: the Steam ID is then empty, the user lookup drops its value filter, and the first user who has linked a Steam account is logged in. This makes it possible for unauthenticated attackers to log in as that user, which is an administrator when an administrator has linked their Steam account. The vulnerability can only be exploited if at least one user has linked a Steam account; the attacker cannot choose which account is taken over.",
+    "epss": 0.00997,
+    "id": "CVE-2026-133427",
+    "in_kev": false,
+    "pct": 0.64338,
+    "published": "2026-12-16",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-1392"
+    ],
+    "desc": "One-api through 0.6.11-preview.7 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to log in as root because CreateRootAccountIfNeed() sets the fixed password 123456. Attackers can authenticate via POST /api/user/login on unchanged instances to control users, tokens, quotas and channels, including stored upstream provider API keys.",
+    "epss": 0.00937,
+    "id": "CVE-2023-54427",
+    "in_kev": false,
+    "pct": 0.62531,
+    "published": "2026-12-15",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-306"
+    ],
+    "desc": "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless  (component: ADBS Docker Image).  Supported versions that are affected are 26.9.4.1-26ai and  26.9.4.2. Easily exploitable vulnerability allows high privileged attacker with network access via Oracle Net to compromise Oracle Autonomous Database Serverless.  While the vulnerability is in Oracle Autonomous Database Serverless, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Autonomous Database Serverless. CVSS 3.1 Base Score 9.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H).",
+    "epss": 0.00878,
+    "id": "CVE-2026-127505",
+    "in_kev": false,
+    "pct": 0.60754,
+    "published": "2026-12-15",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-306"
+    ],
+    "desc": "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text.  While the vulnerability is in Oracle Text, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Text. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).",
+    "epss": 0.00794,
+    "id": "CVE-2026-127506",
+    "in_kev": false,
+    "pct": 0.58116,
+    "published": "2026-12-15",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-306"
+    ],
+    "desc": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows high privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  While the vulnerability is in Oracle Internet Directory, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H).",
+    "epss": 0.00777,
+    "id": "CVE-2026-127457",
+    "in_kev": false,
+    "pct": 0.57563,
+    "published": "2026-12-15",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-89"
+    ],
+    "desc": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection.\n\nThis issue affects e-BAP: before 49555.",
+    "epss": 0.00726,
+    "id": "CVE-2026-80468",
+    "in_kev": false,
+    "pct": 0.5586,
+    "published": "2026-12-10",
+    "score": 9.8,
+    "scored_by": "CNA"
+   }
+  ],
+  "total": 34
+ },
+ "schema": 1,
+ "window_days": 7
+}
