@@ -1,0 +1,689 @@
+{
+ "edition": "2026-12-21",
+ "epss_date": "2026-12-20",
+ "generated_utc": "2026-12-21T01:30:53Z",
+ "kev": {
+  "catalogVersion": "2026.12.18",
+  "count": 1861,
+  "dateReleased": "2026-12-18T19:46:51.5617Z",
+  "due_soon": 11,
+  "items": [
+   {
+    "cveID": "CVE-2026-155117",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "epss": 0.00601,
+    "pct": 0.50356,
+    "product": "MiCollab",
+    "ransomware": "Unknown",
+    "shortDescription": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+    "vendorProject": "Mitel",
+    "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-155112",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "epss": 0.03215,
+    "pct": 0.88862,
+    "product": "MiCollab",
+    "ransomware": "Unknown",
+    "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+    "vendorProject": "Mitel",
+    "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-155111",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "epss": 0.01642,
+    "pct": 0.77741,
+    "product": "MiCollab",
+    "ransomware": "Unknown",
+    "shortDescription": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+    "vendorProject": "Mitel",
+    "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-152079",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2027-01-01",
+    "epss": 0.03502,
+    "pct": 0.89781,
+    "product": "Acronis Backup",
+    "ransomware": "Unknown",
+    "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+    "vendorProject": "Acronis",
+    "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-152070",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2027-01-01",
+    "epss": 0.00801,
+    "pct": 0.58456,
+    "product": "Acronis Backup",
+    "ransomware": "Unknown",
+    "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+    "vendorProject": "Acronis",
+    "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-146888",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "epss": 0.03068,
+    "pct": 0.88337,
+    "product": "MiCollab",
+    "ransomware": "Unknown",
+    "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+    "vendorProject": "Mitel",
+    "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-146879",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "epss": 0.01572,
+    "pct": 0.76755,
+    "product": "MiCollab",
+    "ransomware": "Unknown",
+    "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+    "vendorProject": "Mitel",
+    "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-146868",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "epss": 0.02095,
+    "pct": 0.82679,
+    "product": "MiCollab and MiVoice",
+    "ransomware": "Unknown",
+    "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+    "vendorProject": "Mitel",
+    "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-146859",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "epss": 0.03403,
+    "pct": 0.89487,
+    "product": "MiCollab",
+    "ransomware": "Unknown",
+    "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+    "vendorProject": "Mitel",
+    "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-146857",
+    "dateAdded": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "epss": 0.01649,
+    "pct": 0.77831,
+    "product": "MiCollab",
+    "ransomware": "Unknown",
+    "shortDescription": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+    "vendorProject": "Mitel",
+    "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-154269",
+    "dateAdded": "2026-12-17",
+    "dueDate": "2026-12-20",
+    "epss": 0.01687,
+    "pct": 0.78298,
+    "product": "Core",
+    "ransomware": "Unknown",
+    "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+    "vendorProject": "Drupal",
+    "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-151754",
+    "dateAdded": "2026-12-17",
+    "dueDate": "2026-12-20",
+    "epss": 0.02784,
+    "pct": 0.87151,
+    "product": "Email Security Gateway (ESG)",
+    "ransomware": "Unknown",
+    "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+    "vendorProject": "Barracuda Networks",
+    "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-133146",
+    "dateAdded": "2026-12-17",
+    "dueDate": "2026-12-20",
+    "epss": 0.02714,
+    "pct": 0.86804,
+    "product": "PingAM",
+    "ransomware": "Unknown",
+    "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+    "vendorProject": "Ping Identity",
+    "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-145705",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.80786,
+    "pct": 0.9964,
+    "product": "Windows",
+    "ransomware": "Unknown",
+    "shortDescription": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+    "vendorProject": "Microsoft",
+    "vulnerabilityName": "Microsoft Windows Out-of-bounds Read Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-142383",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.75921,
+    "pct": 0.99542,
+    "product": "FortiWeb",
+    "ransomware": "Unknown",
+    "shortDescription": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "vendorProject": "Fortinet",
+    "vulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-131524",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.09849,
+    "pct": 0.95787,
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "ransomware": "Unknown",
+    "shortDescription": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "vendorProject": "Cisco",
+    "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-120017",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.01303,
+    "pct": 0.72066,
+    "product": "NetWeaver AS ABAP and ABAP Platform",
+    "ransomware": "Unknown",
+    "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+    "vendorProject": "SAP",
+    "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-86934",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.10487,
+    "pct": 0.95983,
+    "product": "FileMaker Server",
+    "ransomware": "Unknown",
+    "shortDescription": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+    "vendorProject": "Claris",
+    "vulnerabilityName": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-58073",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.0163,
+    "pct": 0.77551,
+    "product": "Service Provider Console",
+    "ransomware": "Unknown",
+    "shortDescription": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+    "vendorProject": "Veeam",
+    "vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-58072",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.01444,
+    "pct": 0.74705,
+    "product": "Service Provider Console",
+    "ransomware": "Unknown",
+    "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+    "vendorProject": "Veeam",
+    "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-41225",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.0086,
+    "pct": 0.60316,
+    "product": "BIG-IP",
+    "ransomware": "Unknown",
+    "shortDescription": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+    "vendorProject": "F5",
+    "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-54249",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-30",
+    "epss": 0.25785,
+    "pct": 0.98066,
+    "product": "Experience Manager",
+    "ransomware": "Unknown",
+    "shortDescription": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+    "vendorProject": "Adobe",
+    "vulnerabilityName": "Adobe Experience Manager Server-Side Request Forgery Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-46337",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.01602,
+    "pct": 0.77156,
+    "product": "ADOdb",
+    "ransomware": "Unknown",
+    "shortDescription": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+    "vendorProject": "ADOdb",
+    "vulnerabilityName": "ADOdb SQL Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-29927",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.99705,
+    "pct": 0.99951,
+    "product": "Next.js",
+    "ransomware": "Unknown",
+    "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+    "vendorProject": "Vercel",
+    "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-4576",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.03507,
+    "pct": 0.89796,
+    "product": "Portal and DXP",
+    "ransomware": "Unknown",
+    "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+    "vendorProject": "Liferay",
+    "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-4388",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.17143,
+    "pct": 0.97238,
+    "product": "Portal and DXP",
+    "ransomware": "Unknown",
+    "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+    "vendorProject": "Liferay",
+    "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability"
+   },
+   {
+    "cveID": "CVE-2025-4123",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-30",
+    "epss": 0.9881,
+    "pct": 0.99927,
+    "product": "Grafana",
+    "ransomware": "Unknown",
+    "shortDescription": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+    "vendorProject": "Grafana",
+    "vulnerabilityName": "Grafana Cross-Site Scripting and Open Redirect Vulnerability"
+   },
+   {
+    "cveID": "CVE-2024-38474",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.04449,
+    "pct": 0.91877,
+    "product": "HTTP Server",
+    "ransomware": "Unknown",
+    "shortDescription": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+    "vendorProject": "Apache",
+    "vulnerabilityName": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability"
+   },
+   {
+    "cveID": "CVE-2024-37152",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.20011,
+    "pct": 0.97569,
+    "product": "Argo CD",
+    "ransomware": "Unknown",
+    "shortDescription": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+    "vendorProject": "Argo Project",
+    "vulnerabilityName": "Argo Project Argo CD Improper Authentication Vulnerability"
+   },
+   {
+    "cveID": "CVE-2024-25608",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-30",
+    "epss": 0.02058,
+    "pct": 0.82346,
+    "product": "Portal and DXP",
+    "ransomware": "Unknown",
+    "shortDescription": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+    "vendorProject": "Liferay",
+    "vulnerabilityName": "Liferay Portal and DXP Open Redirect Vulnerability"
+   },
+   {
+    "cveID": "CVE-2024-3157",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-30",
+    "epss": 0.01891,
+    "pct": 0.80722,
+    "product": "Chromium",
+    "ransomware": "Unknown",
+    "shortDescription": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+    "vendorProject": "Google",
+    "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability"
+   },
+   {
+    "cveID": "CVE-2023-45648",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.27812,
+    "pct": 0.98182,
+    "product": "Tomcat",
+    "ransomware": "Unknown",
+    "shortDescription": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+    "vendorProject": "Apache",
+    "vulnerabilityName": "Apache Tomcat Improper Input Validation Vulnerability"
+   },
+   {
+    "cveID": "CVE-2022-32793",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.02247,
+    "pct": 0.83845,
+    "product": "Multiple Products",
+    "ransomware": "Unknown",
+    "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+    "vendorProject": "Apple",
+    "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+   },
+   {
+    "cveID": "CVE-2022-26771",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.028,
+    "pct": 0.87224,
+    "product": "Multiple Products",
+    "ransomware": "Unknown",
+    "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+    "vendorProject": "Apple",
+    "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+   },
+   {
+    "cveID": "CVE-2022-0342",
+    "dateAdded": "2026-12-16",
+    "dueDate": "2026-12-19",
+    "epss": 0.99844,
+    "pct": 0.99961,
+    "product": "Multiple Firewalls",
+    "ransomware": "Unknown",
+    "shortDescription": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+    "vendorProject": "Zyxel",
+    "vulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-142119",
+    "dateAdded": "2026-12-15",
+    "dueDate": "2026-12-18",
+    "epss": 0.32436,
+    "pct": 0.9841,
+    "product": "Workspace",
+    "ransomware": "Unknown",
+    "shortDescription": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+    "vendorProject": "ONLYOFFICE",
+    "vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-123903",
+    "dateAdded": "2026-12-15",
+    "dueDate": "2026-12-18",
+    "epss": 0.85561,
+    "pct": 0.99728,
+    "product": "VMware vCenter Server",
+    "ransomware": "Unknown",
+    "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+    "vendorProject": "Broadcom",
+    "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability"
+   }
+  ],
+  "padded": false
+ },
+ "nvd": {
+  "error": null,
+  "shown": [
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-78",
+     "CWE-306"
+    ],
+    "desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+    "epss": 0.02784,
+    "id": "CVE-2026-151754",
+    "in_kev": true,
+    "pct": 0.87151,
+    "published": "2026-12-16",
+    "score": 9.8,
+    "scored_by": "NVD"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-184"
+    ],
+    "desc": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+    "epss": 0.02714,
+    "id": "CVE-2026-133146",
+    "in_kev": true,
+    "pct": 0.86804,
+    "published": "2026-12-17",
+    "score": 9.8,
+    "scored_by": "NVD"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943. This affects an unknown function of the file /usr/sbin/offline-notifier.cron. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
+    "epss": 0.0374,
+    "id": "CVE-2026-155988",
+    "in_kev": false,
+    "pct": 0.90431,
+    "published": "2026-12-20",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the function BTRequestGetSmartConnectStatus of the component JNAP btsmartconnect. The manipulation of the argument pin results in os command injection. The attack may be performed from remote. The exploit has been released to the public and may be used for attacks.",
+    "epss": 0.0367,
+    "id": "CVE-2026-155990",
+    "in_kev": false,
+    "pct": 0.90242,
+    "published": "2026-12-20",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function set_ap_map_config of the file mainfunction.cgi. The manipulation of the argument map_number/previous_number leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 1.5.1.7 is sufficient to resolve this issue. It is suggested to upgrade the affected component. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
+    "epss": 0.0339,
+    "id": "CVE-2026-155966",
+    "in_kev": false,
+    "pct": 0.89444,
+    "published": "2026-12-20",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was detected in DrayTek Vigor2960 1.5.1.6. This affects the function delete_map_profile of the file mainfunction.cgi of the component AP Map Deletion Handler. The manipulation of the argument map_number/previous_number results in os command injection. The attack may be launched remotely. The exploit is now public and may be used. Upgrading to version 1.5.1.7 mitigates this issue. Upgrading the affected component is recommended. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
+    "epss": 0.0339,
+    "id": "CVE-2026-155967",
+    "in_kev": false,
+    "pct": 0.89444,
+    "published": "2026-12-20",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_profile of the file mainfunction.cgi. This manipulation of the argument profile_number/previous_number causes os command injection. Remote exploitation of the attack is possible. The exploit has been published and may be used. Upgrading to version 1.5.1.7 will fix this issue. It is recommended to upgrade the affected component. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
+    "epss": 0.0339,
+    "id": "CVE-2026-155968",
+    "in_kev": false,
+    "pct": 0.89444,
+    "published": "2026-12-20",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation of the argument diagAddr results in os command injection. The attack is possible to be carried out remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.03143,
+    "id": "CVE-2026-155970",
+    "in_kev": false,
+    "pct": 0.88611,
+    "published": "2026-12-20",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-74",
+     "CWE-77"
+    ],
+    "desc": "A vulnerability has been found in DrayTek Vigor2960 1.5.1.6. Affected is the function setSWMOption of the file /cgi-bin/mainfunction.cgi of the component Switch Management. Such manipulation of the argument mac_addr leads to command injection. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 1.5.1.7 is able to address this issue. Upgrading the affected component is advised. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
+    "epss": 0.03082,
+    "id": "CVE-2026-155969",
+    "in_kev": false,
+    "pct": 0.88387,
+    "published": "2026-12-20",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.",
+    "epss": 0.03029,
+    "id": "CVE-2026-152163",
+    "in_kev": false,
+    "pct": 0.88188,
+    "published": "2026-12-15",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was identified in Linksys MR6350 1.1.3.216612/1.1.3.216943. This impacts an unknown function of the file /usr/sbin/sct_server. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.",
+    "epss": 0.02978,
+    "id": "CVE-2026-155989",
+    "in_kev": false,
+    "pct": 0.87993,
+    "published": "2026-12-20",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.02828,
+    "id": "CVE-2026-155981",
+    "in_kev": false,
+    "pct": 0.8735,
+    "published": "2026-12-20",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
+    "epss": 0.02802,
+    "id": "CVE-2026-151302",
+    "in_kev": false,
+    "pct": 0.87229,
+    "published": "2026-12-14",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.0263,
+    "id": "CVE-2026-155980",
+    "in_kev": false,
+    "pct": 0.86336,
+    "published": "2026-12-20",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-78"
+    ],
+    "desc": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update action, which is passed unescaped to a wget exec call, to execute commands as root.",
+    "epss": 0.02298,
+    "id": "CVE-2026-155912",
+    "in_kev": false,
+    "pct": 0.84218,
+    "published": "2026-12-18",
+    "score": 9.8,
+    "scored_by": "CNA"
+   }
+  ],
+  "total": 56
+ },
+ "schema": 1,
+ "window_days": 7
+}
