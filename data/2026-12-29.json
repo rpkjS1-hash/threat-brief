@@ -1,0 +1,325 @@
+{
+ "edition": "2026-12-29",
+ "epss_date": "2026-12-28",
+ "generated_utc": "2026-12-29T04:22:47Z",
+ "kev": {
+  "catalogVersion": "2026.12.28",
+  "count": 1870,
+  "dateReleased": "2026-12-28T18:50:03.3861Z",
+  "due_soon": 9,
+  "items": [
+   {
+    "cveID": "CVE-2026-155261",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "epss": 0.00584,
+    "pct": 0.49252,
+    "product": "Rocket Terminal Emulator",
+    "ransomware": "Unknown",
+    "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+    "vendorProject": "Rocket Software",
+    "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-152654",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "epss": 0.01991,
+    "pct": 0.81857,
+    "product": "SMA1000 Appliances",
+    "ransomware": "Unknown",
+    "shortDescription": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+    "vendorProject": "SonicWall",
+    "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-139968",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "epss": 0.02231,
+    "pct": 0.83826,
+    "product": "Movable Type",
+    "ransomware": "Unknown",
+    "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "vendorProject": "Six Apart",
+    "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-156442",
+    "dateAdded": "2026-12-23",
+    "dueDate": "2026-12-26",
+    "epss": 0.02174,
+    "pct": 0.83397,
+    "product": "CatDV",
+    "ransomware": "Unknown",
+    "shortDescription": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+    "vendorProject": "Quantum",
+    "vulnerabilityName": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-156441",
+    "dateAdded": "2026-12-23",
+    "dueDate": "2026-12-26",
+    "epss": 0.03033,
+    "pct": 0.88275,
+    "product": "CatDV",
+    "ransomware": "Unknown",
+    "shortDescription": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+    "vendorProject": "Quantum",
+    "vulnerabilityName": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-144980",
+    "dateAdded": "2026-12-23",
+    "dueDate": "2026-12-26",
+    "epss": 0.01298,
+    "pct": 0.72103,
+    "product": "Movable Type",
+    "ransomware": "Unknown",
+    "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+    "vendorProject": "Six Apart",
+    "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-125615",
+    "dateAdded": "2026-12-23",
+    "dueDate": "2026-12-26",
+    "epss": 0.8246,
+    "pct": 0.99675,
+    "product": "Movable Type",
+    "ransomware": "Unknown",
+    "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+    "vendorProject": "Six Apart",
+    "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability"
+   }
+  ],
+  "padded": false
+ },
+ "nvd": {
+  "error": null,
+  "shown": [
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the function ExecSysCommand of the component JNAP Diagnostics. This manipulation of the argument cmd/param causes os command injection. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.04567,
+    "id": "CVE-2026-156254",
+    "in_kev": false,
+    "pct": 0.92104,
+    "published": "2026-12-22",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
+    "epss": 0.03138,
+    "id": "CVE-2026-156354",
+    "in_kev": false,
+    "pct": 0.88661,
+    "published": "2026-12-22",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-287",
+     "CWE-306"
+    ],
+    "desc": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+    "epss": 0.02438,
+    "id": "CVE-2026-158539",
+    "in_kev": false,
+    "pct": 0.85261,
+    "published": "2026-12-23",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.",
+    "epss": 0.01856,
+    "id": "CVE-2026-158545",
+    "in_kev": false,
+    "pct": 0.80458,
+    "published": "2026-12-23",
+    "score": 9.6,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiRepeaterConfig in the library /lib/cste_modules/wireless.so. This manipulation of the argument apcliKey causes stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been published and may be used.",
+    "epss": 0.01354,
+    "id": "CVE-2026-156337",
+    "in_kev": false,
+    "pct": 0.73261,
+    "published": "2026-12-22",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-22"
+    ],
+    "desc": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c_name leads to path traversal. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.01317,
+    "id": "CVE-2026-156255",
+    "in_kev": false,
+    "pct": 0.72471,
+    "published": "2026-12-22",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-287"
+    ],
+    "desc": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "epss": 0.01196,
+    "id": "CVE-2026-160180",
+    "in_kev": false,
+    "pct": 0.69836,
+    "published": "2026-12-27",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+    "epss": 0.01124,
+    "id": "CVE-2026-158540",
+    "in_kev": false,
+    "pct": 0.68074,
+    "published": "2026-12-23",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This impacts the function setIPv6LanCfg.set_DhcpSParam in the library /lib/cste_modules/ipv6.so. Performing a manipulation of the argument interfacenameds results in stack-based buffer overflow. The attack can be initiated remotely. The exploit has been made public and could be used.",
+    "epss": 0.01078,
+    "id": "CVE-2026-156339",
+    "in_kev": false,
+    "pct": 0.66915,
+    "published": "2026-12-22",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-1321"
+    ],
+    "desc": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers can send set_node and insert_node operations with __proto__ paths to bypass auth checks, inject SQL through the MySQL connection, and execute OS commands via Seahub pickle deserialization.",
+    "epss": 0.01067,
+    "id": "CVE-2026-157897",
+    "in_kev": false,
+    "pct": 0.66672,
+    "published": "2026-12-22",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "4.0",
+    "cwes": [
+     "CWE-287"
+    ],
+    "desc": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and receive a login token for the victim's account.",
+    "epss": 0.0097,
+    "id": "CVE-2026-157933",
+    "in_kev": false,
+    "pct": 0.63773,
+    "published": "2026-12-22",
+    "score": 9.3,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddConfig of the file wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized.",
+    "epss": 0.00968,
+    "id": "CVE-2026-156340",
+    "in_kev": false,
+    "pct": 0.63701,
+    "published": "2026-12-22",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used.",
+    "epss": 0.00859,
+    "id": "CVE-2026-158533",
+    "in_kev": false,
+    "pct": 0.60326,
+    "published": "2026-12-23",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-22"
+    ],
+    "desc": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST request to /remove with a crafted file parameter passed to os.RemoveAll() to recursively delete files and directories writable by the process.",
+    "epss": 0.00797,
+    "id": "CVE-2026-160556",
+    "in_kev": false,
+    "pct": 0.58318,
+    "published": "2026-12-27",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-862"
+    ],
+    "desc": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
+    "epss": 0.00792,
+    "id": "CVE-2026-13261",
+    "in_kev": false,
+    "pct": 0.5814,
+    "published": "2026-12-23",
+    "score": 9.1,
+    "scored_by": "CNA"
+   }
+  ],
+  "total": 24
+ },
+ "schema": 1,
+ "window_days": 7
+}
