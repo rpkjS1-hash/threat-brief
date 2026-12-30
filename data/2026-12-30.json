@@ -1,0 +1,324 @@
+{
+ "edition": "2026-12-30",
+ "epss_date": "2026-12-29",
+ "generated_utc": "2026-12-30T02:57:13Z",
+ "kev": {
+  "catalogVersion": "2026.12.29",
+  "count": 1874,
+  "dateReleased": "2026-12-29T17:48:43.0698Z",
+  "due_soon": 13,
+  "items": [
+   {
+    "cveID": "CVE-2026-161211",
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "epss": 0.02955,
+    "pct": 0.87987,
+    "product": "Nu.Validator",
+    "ransomware": "Unknown",
+    "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+    "vendorProject": "Validator",
+    "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-149358",
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "epss": null,
+    "pct": null,
+    "product": "boss Supervisors",
+    "ransomware": "Unknown",
+    "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+    "vendorProject": "CAREL",
+    "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-52728",
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "epss": 0.00685,
+    "pct": 0.54233,
+    "product": "GenericObject",
+    "ransomware": "Unknown",
+    "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+    "vendorProject": "pluginsGLPI",
+    "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability"
+   },
+   {
+    "cveID": "CVE-2020-15175",
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "epss": 0.69859,
+    "pct": 0.99401,
+    "product": "GLPI",
+    "ransomware": "Unknown",
+    "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+    "vendorProject": "GLPI Project / Teclib",
+    "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-155261",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "epss": 0.01396,
+    "pct": 0.74061,
+    "product": "Rocket Terminal Emulator",
+    "ransomware": "Unknown",
+    "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+    "vendorProject": "Rocket Software",
+    "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-152654",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "epss": 0.02665,
+    "pct": 0.86638,
+    "product": "SMA1000 Appliances",
+    "ransomware": "Unknown",
+    "shortDescription": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+    "vendorProject": "SonicWall",
+    "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-139968",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "epss": 0.08812,
+    "pct": 0.95464,
+    "product": "Movable Type",
+    "ransomware": "Unknown",
+    "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "vendorProject": "Six Apart",
+    "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability"
+   }
+  ],
+  "padded": false
+ },
+ "nvd": {
+  "error": null,
+  "shown": [
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-287",
+     "CWE-306"
+    ],
+    "desc": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+    "epss": 0.02438,
+    "id": "CVE-2026-158539",
+    "in_kev": false,
+    "pct": 0.85275,
+    "published": "2026-12-23",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.",
+    "epss": 0.01856,
+    "id": "CVE-2026-158545",
+    "in_kev": false,
+    "pct": 0.80476,
+    "published": "2026-12-23",
+    "score": 9.6,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-287"
+    ],
+    "desc": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "epss": 0.01196,
+    "id": "CVE-2026-160180",
+    "in_kev": false,
+    "pct": 0.69863,
+    "published": "2026-12-27",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+    "epss": 0.01124,
+    "id": "CVE-2026-158540",
+    "in_kev": false,
+    "pct": 0.68099,
+    "published": "2026-12-23",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-288"
+    ],
+    "desc": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for accounts without two-factor authentication.",
+    "epss": 0.01054,
+    "id": "CVE-2026-161356",
+    "in_kev": false,
+    "pct": 0.6624,
+    "published": "2026-12-29",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-288"
+    ],
+    "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+    "epss": 0.00997,
+    "id": "CVE-2026-160777",
+    "in_kev": false,
+    "pct": 0.64595,
+    "published": "2026-12-28",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used.",
+    "epss": 0.00859,
+    "id": "CVE-2026-158533",
+    "in_kev": false,
+    "pct": 0.60349,
+    "published": "2026-12-23",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-862"
+    ],
+    "desc": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
+    "epss": 0.00792,
+    "id": "CVE-2026-13261",
+    "in_kev": false,
+    "pct": 0.58159,
+    "published": "2026-12-23",
+    "score": 9.1,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-89"
+    ],
+    "desc": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a crafted authentication cookie processed by SOGoSession valueForSessionKey: to read or modify the SOGo database and authenticate as existing users.",
+    "epss": 0.00775,
+    "id": "CVE-2026-160954",
+    "in_kev": false,
+    "pct": 0.57595,
+    "published": "2026-12-28",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "4.0",
+    "cwes": [
+     "CWE-89"
+    ],
+    "desc": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.",
+    "epss": 0.00661,
+    "id": "CVE-2026-161347",
+    "in_kev": false,
+    "pct": 0.53171,
+    "published": "2026-12-29",
+    "score": 9.3,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-259",
+     "CWE-798"
+    ],
+    "desc": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": null,
+    "id": "CVE-2026-161538",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-30",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "4.0",
+    "cwes": [
+     "CWE-285",
+     "CWE-863"
+    ],
+    "desc": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": null,
+    "id": "CVE-2026-161581",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-30",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-862",
+     "CWE-863"
+    ],
+    "desc": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. TRENDnet confirmed that the TEW-673GRU has been EOL since 2012 and that there is no way for them to check whether such a vulnerability exists or any method for them to patch the potential vulnerability, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer.",
+    "epss": null,
+    "id": "CVE-2026-161531",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-29",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_url results in os command injection. The attack can be launched remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": null,
+    "id": "CVE-2026-161499",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-29",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-1394"
+    ],
+    "desc": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Attackers can compute a valid code offline from an account e-mail such as root@codefever.cn and submit it to resetPassword() to take over administrator accounts.",
+    "epss": null,
+    "id": "CVE-2023-54432",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-30",
+    "score": 9.8,
+    "scored_by": "CNA"
+   }
+  ],
+  "total": 25
+ },
+ "schema": 1,
+ "window_days": 7
+}
