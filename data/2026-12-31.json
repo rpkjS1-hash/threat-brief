@@ -1,0 +1,413 @@
+{
+ "edition": "2026-12-31",
+ "epss_date": "2026-12-30",
+ "generated_utc": "2026-12-31T02:59:23Z",
+ "kev": {
+  "catalogVersion": "2026.12.30",
+  "count": 1882,
+  "dateReleased": "2026-12-30T15:51:05.4745Z",
+  "due_soon": 15,
+  "items": [
+   {
+    "cveID": "CVE-2026-160619",
+    "dateAdded": "2026-12-30",
+    "dueDate": "2027-01-02",
+    "epss": 0.01479,
+    "pct": 0.75516,
+    "product": "MF",
+    "ransomware": "Unknown",
+    "shortDescription": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+    "vendorProject": "PaperCut",
+    "vulnerabilityName": "PaperCut MF Deserialization of Untrusted Data Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-160618",
+    "dateAdded": "2026-12-30",
+    "dueDate": "2027-01-13",
+    "epss": 0.00613,
+    "pct": 0.5077,
+    "product": "NG/MF",
+    "ransomware": "Unknown",
+    "shortDescription": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+    "vendorProject": "PaperCut",
+    "vulnerabilityName": "PaperCut MF External Control of File Name or Path Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-160616",
+    "dateAdded": "2026-12-30",
+    "dueDate": "2027-01-13",
+    "epss": 0.0054,
+    "pct": 0.46749,
+    "product": "PaperCut NG/MF",
+    "ransomware": "Unknown",
+    "shortDescription": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+    "vendorProject": "PaperCut",
+    "vulnerabilityName": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-149566",
+    "dateAdded": "2026-12-30",
+    "dueDate": "2027-01-02",
+    "epss": 0.01263,
+    "pct": 0.71444,
+    "product": "VMware vCenter",
+    "ransomware": "Unknown",
+    "shortDescription": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+    "vendorProject": "Broadcom",
+    "vulnerabilityName": "Broadcom VMware vCenter OS Command Injection Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-107105",
+    "dateAdded": "2026-12-30",
+    "dueDate": "2027-01-02",
+    "epss": 0.00798,
+    "pct": 0.58412,
+    "product": "Trellix HX Console",
+    "ransomware": "Unknown",
+    "shortDescription": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+    "vendorProject": "Trellix",
+    "vulnerabilityName": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-107101",
+    "dateAdded": "2026-12-30",
+    "dueDate": "2027-01-02",
+    "epss": 0.00808,
+    "pct": 0.58717,
+    "product": "Trellix HX Console",
+    "ransomware": "Unknown",
+    "shortDescription": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+    "vendorProject": "Trellix",
+    "vulnerabilityName": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-94182",
+    "dateAdded": "2026-12-30",
+    "dueDate": "2027-01-02",
+    "epss": 0.0076,
+    "pct": 0.5711,
+    "product": "PaperCut NG/MF",
+    "ransomware": "Unknown",
+    "shortDescription": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+    "vendorProject": "PaperCut",
+    "vulnerabilityName": "PaperCut NG/MF Weak Authentication Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-13403",
+    "dateAdded": "2026-12-30",
+    "dueDate": "2027-01-02",
+    "epss": 0.00679,
+    "pct": 0.54019,
+    "product": "Trellix HX Console",
+    "ransomware": "Unknown",
+    "shortDescription": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+    "vendorProject": "Trellix",
+    "vulnerabilityName": "Trellix HX Console Server-Side Request Forgery Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-161211",
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "epss": 0.06258,
+    "pct": 0.9396,
+    "product": "Nu.Validator",
+    "ransomware": "Unknown",
+    "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+    "vendorProject": "Validator",
+    "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-149358",
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "epss": null,
+    "pct": null,
+    "product": "boss Supervisors",
+    "ransomware": "Unknown",
+    "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+    "vendorProject": "CAREL",
+    "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-52728",
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "epss": 0.02113,
+    "pct": 0.82953,
+    "product": "GenericObject",
+    "ransomware": "Unknown",
+    "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+    "vendorProject": "pluginsGLPI",
+    "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability"
+   },
+   {
+    "cveID": "CVE-2020-15175",
+    "dateAdded": "2026-12-29",
+    "dueDate": "2027-01-01",
+    "epss": 0.69753,
+    "pct": 0.994,
+    "product": "GLPI",
+    "ransomware": "Unknown",
+    "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+    "vendorProject": "GLPI Project / Teclib",
+    "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-155261",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "epss": 0.01601,
+    "pct": 0.77337,
+    "product": "Rocket Terminal Emulator",
+    "ransomware": "Unknown",
+    "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+    "vendorProject": "Rocket Software",
+    "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-152654",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "epss": 0.02702,
+    "pct": 0.86853,
+    "product": "SMA1000 Appliances",
+    "ransomware": "Unknown",
+    "shortDescription": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+    "vendorProject": "SonicWall",
+    "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+   },
+   {
+    "cveID": "CVE-2026-139968",
+    "dateAdded": "2026-12-28",
+    "dueDate": "2026-12-31",
+    "epss": 0.09362,
+    "pct": 0.95677,
+    "product": "Movable Type",
+    "ransomware": "Unknown",
+    "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+    "vendorProject": "Six Apart",
+    "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability"
+   }
+  ],
+  "padded": false
+ },
+ "nvd": {
+  "error": null,
+  "shown": [
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-502"
+    ],
+    "desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+    "epss": 0.01479,
+    "id": "CVE-2026-160619",
+    "in_kev": true,
+    "pct": 0.75516,
+    "published": "2026-12-29",
+    "score": 9.8,
+    "scored_by": "NVD"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-77",
+     "CWE-78"
+    ],
+    "desc": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can be launched remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.02824,
+    "id": "CVE-2026-162122",
+    "in_kev": false,
+    "pct": 0.87437,
+    "published": "2026-12-30",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-78"
+    ],
+    "desc": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the cluster node. An attacker needs client access to the managed server with permission to run a small set of database commands; on servers without authentication configured, any client that can reach the server port can exploit this flaw to gain root privileges on the cluster node.",
+    "epss": 0.01626,
+    "id": "CVE-2026-162399",
+    "in_kev": false,
+    "pct": 0.77689,
+    "published": "2026-12-30",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-288"
+    ],
+    "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+    "epss": 0.01446,
+    "id": "CVE-2026-160777",
+    "in_kev": false,
+    "pct": 0.74932,
+    "published": "2026-12-28",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-306"
+    ],
+    "desc": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /api/v1/sandboxes routes to manage sandboxes, transfer files, and execute arbitrary commands via the exec endpoint.",
+    "epss": 0.01064,
+    "id": "CVE-2026-162065",
+    "in_kev": false,
+    "pct": 0.66608,
+    "published": "2026-12-29",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "4.0",
+    "cwes": [
+     "CWE-285",
+     "CWE-863"
+    ],
+    "desc": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.00957,
+    "id": "CVE-2026-161581",
+    "in_kev": false,
+    "pct": 0.63417,
+    "published": "2026-12-30",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-862",
+     "CWE-863"
+    ],
+    "desc": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. TRENDnet confirmed that the TEW-673GRU has been EOL since 2012 and that there is no way for them to check whether such a vulnerability exists or any method for them to patch the potential vulnerability, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer.",
+    "epss": 0.00893,
+    "id": "CVE-2026-161531",
+    "in_kev": false,
+    "pct": 0.61401,
+    "published": "2026-12-29",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [],
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\n\ntcp_v4_err() and udp_err() look up the socket that sent the quoted\npacket by its IPv4 address fields, and can find an IPv6 socket that\nnever sends IPv4. Such a socket holds the LOOPBACK4_IPV6 placeholder\n(127.0.0.6) in those fields, which a remote sender can write in the\nquoted header, and a UDP socket bound to :: is found by port alone.\n\nThe IPv4 handler then acts on the IPv6 socket. A Fragmentation Needed\ncaches an IPv4 route in it, which the next IPv6 transmit reads as an\nrt6_info, 32 bytes past the end of the rtable:\n\n  BUG: KASAN: slab-out-of-bounds in ip6_xmit+0x141/0x1020\n  Read of size 8 at addr ff110000110c19d0 by task v4mapped_rtable/239\n\nA destination unreachable aborts a pending IPv6 handshake, and\nipv4_sk_update_pmtu() reads a cached rt6_info as an rtable.\n\nThis is remotely reachable in at least three ways. A TCP child that\ncookie_v6_check() creates from an ACK with a v4-mapped source address is\nhashed by the placeholder (2^29 guesses for the cookie). An ordinary IPv6\nconnection is found the same way if its hash equals the hash of the\nplaceholder tuple (2^32 attempts, as long as nothing leaks the keys).\nThe third way is an L2TP tunnel socket over UDP/IPv6 bound to ::, which\nis found by port alone.\n\nFix this where the handlers act on the socket:\n- tcp_v4_err() ignores the error if the socket sends IPv6: its\n  icsk_af_ops build an IPv6 header, or it is a request made from an\n  IPv6 SYN. The address alone is not enough, as an IPv6 connection can\n  have a v4-mapped local address.\n- udp_err() and __udp4_lib_err_encap() ignore an IPv6 socket whose\n  local address is neither :: nor v4-mapped, and ipv4_sk_update_pmtu()\n  leaves a cached route of another family alone. The latter covers an\n  unconnected kernel L2TP socket bound to ::, which sends IPv6.\n\nAlso, make mptcpv6_handle_mapped() and mptcp_subflow_tcp_fallback() use\nWRITE_ONCE() so this can't introduce a data race with tcp_v4_err(),\nwhich now reads icsk_af_ops even while the user owns the socket.\n\nTested on v7.4-rc7 and on stable 7.3, 6.18, 6.12, 6.6 and 6.1 with KASAN.\nWithout the patch, a forged ICMPv4 error triggers the report above\nthrough each of the three routes; with it, none do. v4-mapped sockets\nand dual-stack sockets that send IPv4 still get their ICMP errors.\n\nI found the second and third remote routes during an LLM-based variant\nanalysis of netdev patches that had KASAN reports. Hyunwoo Kim found the\nfirst route.",
+    "epss": 0.00883,
+    "id": "CVE-2026-157840",
+    "in_kev": false,
+    "pct": 0.61118,
+    "published": "2026-12-29",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-259",
+     "CWE-798"
+    ],
+    "desc": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "epss": 0.00859,
+    "id": "CVE-2026-161538",
+    "in_kev": false,
+    "pct": 0.60412,
+    "published": "2026-12-30",
+    "score": 10.0,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [],
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nxdp: Size zero-copy skbs from the data, not the frame size\n\nxdp_build_skb_from_zc() gives the skb head the frame size of the XSk\nbuffer, with the skb shared info at its end. Only multi-buffer pools\nreserve tailroom, so a device may fill a single-buffer XSk frame to its\nend. Packet data then overwrites the whole shared info of the new skb,\n320 bytes on x86_64, its flags, frag list and destructor_arg included.\nWith 2K chunks, no UMEM headroom and the default MTU, a 1514 byte frame\nthat XDP passes on ice, idpf or gve needs 256 + 1514 + 320 = 2090 bytes\nand gets 2048, and the sender controls the first 48 bytes.\n\nThe copies of the head and the fragments also round the length up to\n16 bytes, and read and write past the data, with 4K chunks past the\nend of the page.\n\nSize the head from the data, and copy the exact length. Heads larger\nthan a page come from kmalloc, not the page pool.\n\nFound again by an AI code review agent, and the 2K case by reading the\ncode. Reproduced out of tree, with a test module and the AF_XDP\npage-pool RFC on fbnic in QEMU.",
+    "epss": 0.00174,
+    "id": "CVE-2026-157741",
+    "in_kev": false,
+    "pct": 0.06546,
+    "published": "2026-12-29",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-119",
+     "CWE-121"
+    ],
+    "desc": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cstecgi.cgi of the component VPN Lease Parser. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been published and may be used.",
+    "epss": null,
+    "id": "CVE-2026-162178",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-30",
+    "score": 9.9,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-288"
+    ],
+    "desc": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential regardless of configured authentication mode. Unauthenticated attackers can POST username dcim and password dcimadmin on SAML or OIDC installations to obtain site administrator sessions without the identity provider.",
+    "epss": null,
+    "id": "CVE-2026-162566",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-30",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-266"
+    ],
+    "desc": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration. Attackers can submit user[role]=admin in a POST to /auth/user/password/register, sign in without email confirmation, and read or modify users, settings and business records.",
+    "epss": null,
+    "id": "CVE-2026-162574",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-30",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-78"
+    ],
+    "desc": "Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated remote attackers can submit a locale value with a single quote and shell metacharacters, interpolated into a yt-dlp command run via execSync, to execute commands as the service user.",
+    "epss": null,
+    "id": "CVE-2026-162577",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-30",
+    "score": 9.8,
+    "scored_by": "CNA"
+   },
+   {
+    "cvss_version": "3.1",
+    "cwes": [
+     "CWE-78"
+    ],
+    "desc": "Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username validation or authentication fails, weblogin.lua concatenates the original, unvalidated username parameter into a double-quoted argument of a /usr/bin/black_box command run through os.execute, where shell command substitution remains active. Attackers can send a login request with a username containing $(...) command substitution to execute commands in the root nginx process.",
+    "epss": null,
+    "id": "CVE-2026-71999",
+    "in_kev": false,
+    "pct": null,
+    "published": "2026-12-30",
+    "score": 9.8,
+    "scored_by": "CNA"
+   }
+  ],
+  "total": 18
+ },
+ "schema": 1,
+ "window_days": 7
+}
